@@ -14,6 +14,7 @@ import com.eculine.wsecu.entity.VistaEcu;
 import com.eculine.wsecu.service.VistaEcuService;
 
 
+
 @RestController
 public class VistaEcuController {
     
@@ -32,9 +33,19 @@ public class VistaEcuController {
     @ResponseStatus(HttpStatus.CREATED)
     public void enviarXMLECU(String bl, Integer valorEstado){
 
-        //generar conexion FTP
         
         //crear estructura XML
         //enviar XML a FTP ECU
+
+        //FIN
     }
+
+
+    @GetMapping("/traerArchivos")
+    @ResponseStatus(HttpStatus.ACCEPTED)
+    public void getFiles() {
+        
+        vistaEcuService.getFiles();
+    }
+    
 }
