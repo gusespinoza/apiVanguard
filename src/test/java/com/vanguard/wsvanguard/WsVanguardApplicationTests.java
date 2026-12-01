@@ -1,10 +1,10 @@
-package com.eculine.wsecu;
+package com.vanguard.wsvanguard;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
 
 @SpringBootTest
-class WsecuApplicationTests {
+class WsVanguardApplicationTests {
 
 	@Test
 	void contextLoads() {
